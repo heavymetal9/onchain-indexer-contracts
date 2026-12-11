@@ -8,3 +8,4 @@
 - [2026-12-03 20:09 UTC] Subgraph Indexed | Block Lag: 2 blocks
 - [2026-12-06 00:53 UTC] Subgraph Indexed | Block Lag: 0 blocks
 - [2026-12-10 08:11 UTC] Subgraph Indexed | Block Lag: 1 blocks
+- [2026-12-11 11:52 UTC] Subgraph Indexed | Block Lag: 1 blocks
